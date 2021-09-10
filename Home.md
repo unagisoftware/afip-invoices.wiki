@@ -18,7 +18,7 @@ El sistema permite la creación y consulta de **comprobantes**. Un comprobante p
 
 En [este enlace](https://github.com/unagisoftware/afip-invoices/wiki/Alta-de-comprobantes) se puede encontrar una guía sobre cómo generar comprobantes utilizando la API.
 
-La documentación oficial de AFIP puede encontrarse en [este enalce](https://www.afip.gob.ar/fe/ayuda//documentos/Manual-desarrollador-V.2.21.pdf).
+La documentación oficial de AFIP puede encontrarse en [este enlace](https://www.afip.gob.ar/fe/ayuda//documentos/Manual-desarrollador-V.2.21.pdf).
 
 ### Personas
 
