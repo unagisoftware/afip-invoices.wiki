@@ -10,7 +10,7 @@ Existen algunas estructuras básicas que son importantes de entender antes de in
 
 Una **entidad** en el sistema representa una persona física o jurídica en AFIP. Contiene los datos necesarios para poder hacer consultas y generar comprobantes. Cada entidad requiere al menos tener una CUIT, un certificado y una clave privada para poder realizar la conexión con la API de AFIP.
 
-En [este enlace](https://github.com/unagisoftware/afip-invoices/wiki/Creaci%C3%B3n-renovaci%C3%B3n-de-certificados-de-AFIP) se puede encontrar una guía sobre cómo crear entidades y generar y/o renovar sus certificados utilizando la API.
+En [este enlace](https://github.com/unagisoftware/afip-invoices/wiki/Creaci%C3%B3n-renovaci%C3%B3n-de-certificados-de-AFIP) se puede encontrar una guía sobre cómo crear entidades y generar y/o renovar sus certificados utilizando la API en entorno productivo (y en [este otro](https://github.com/unagisoftware/afip-invoices/wiki/Creaci%C3%B3n-de-certificados-de-homologaci%C3%B3n-de-AFIP-(testing)) en entorno de _homologación_ o testing).
 
 ### Comprobantes
 
