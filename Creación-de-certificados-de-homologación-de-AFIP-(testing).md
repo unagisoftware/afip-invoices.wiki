@@ -5,7 +5,7 @@ Para ello, debemos integrar los endpoints de gestión de entidades y sus certifi
 - Factura Electrónica.
 - Servicio Consulta Padrón A5.
 
-A fin de explicar el proceso, enumeraremos los pasos necesarios. Cada paso indicará el nombre del sistema que interviene, y su título tendrá un color en función de quién tiene que realizarlo: dueño de la **API de AFIP (a través de AFIP-Admin)** o el **cliente (a través de el Portal de AFIP con clave fiscal)**.
+A fin de explicar el proceso, enumeraremos los pasos necesarios. Cada paso indicará el nombre del sistema que interviene en función de quién tiene que realizarlo: dueño de la **API de AFIP (a través de AFIP-Admin)** o el **cliente (a través de el Portal de AFIP con clave fiscal)**.
 
 # Pasos
 
